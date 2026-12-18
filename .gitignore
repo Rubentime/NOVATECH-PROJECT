@@ -1,0 +1,13 @@
+# Fichiers temporaires
+*.bak
+*.tmp
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
